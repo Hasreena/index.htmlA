@@ -1,117 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Happy Birthday Alekhya</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            height: 100vh;
-            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
-            overflow: hidden;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: 'Segoe UI', sans-serif;
-        }
+<meta charset="UTF-8">
+<title>Happy Birthday Alekhya</title>
 
-        .card {
-            background: rgba(255, 255, 255, 0.95);
-            padding: 40px;
-            border-radius: 20px;
-            text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-            max-width: 550px;
-            z-index: 1;
-        }
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #ff5f9e, #ffb6c1, #ffd1dc);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-        h1 {
-            color: #e91e63;
-            font-size: 38px;
-            margin-bottom: 10px;
-        }
+/* Big Central Card */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 45px;
+    border-radius: 30px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 0 40px rgba(255, 0, 120, 0.5);
+    z-index: 2;
+}
 
-        h2 {
-            color: #ff4081;
-            margin-bottom: 20px;
-        }
+/* Titles */
+h1 {
+    font-size: 42px;
+    color: #e91e63;
+}
+h2 {
+    color: #ff1493;
+    margin-bottom: 20px;
+}
 
-        p {
-            font-size: 18px;
-            color: #444;
-            line-height: 1.7;
-            margin-bottom: 15px;
-        }
+/* Text */
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
 
-        .from {
-            margin-top: 30px;
-            font-size: 20px;
-            color: #e91e63;
-            font-weight: bold;
-        }
+/* Signature */
+.from {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #e91e63;
+}
 
-        /* Floating Hearts */
-        .heart {
-            position: absolute;
-            color: rgba(255, 0, 100, 0.7);
-            font-size: 20px;
-            animation: float 8s linear infinite;
-        }
+/* BIG PULSING HEART */
+.big-heart {
+    font-size: 120px;
+    animation: pulse 1.5s infinite;
+    margin: 15px 0;
+}
 
-        @keyframes float {
-            0% {
-                transform: translateY(100vh) scale(0.5);
-                opacity: 1;
-            }
-            100% {
-                transform: translateY(-10vh) scale(1.5);
-                opacity: 0;
-            }
-        }
-    </style>
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    bottom: -50px;
+    font-size: 40px;
+    animation: floatUp 10s linear infinite;
+    opacity: 0.9;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) scale(0.8);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120vh) scale(1.6);
+        opacity: 0;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <!-- Floating Hearts -->
-    <div class="heart" style="left:10%; animation-delay:0s;">❤️</div>
-    <div class="heart" style="left:20%; animation-delay:2s;">💖</div>
-    <div class="heart" style="left:30%; animation-delay:4s;">💕</div>
-    <div class="heart" style="left:40%; animation-delay:1s;">❤️</div>
-    <div class="heart" style="left:50%; animation-delay:3s;">💗</div>
-    <div class="heart" style="left:60%; animation-delay:5s;">💕</div>
-    <div class="heart" style="left:70%; animation-delay:2s;">💖</div>
-    <div class="heart" style="left:80%; animation-delay:4s;">❤️</div>
-    <div class="heart" style="left:90%; animation-delay:1s;">💝</div>
+<!-- MANY BIG FLOATING HEARTS -->
+<div class="heart" style="left:5%; animation-delay:0s;">❤️</div>
+<div class="heart" style="left:15%; animation-delay:2s;">💖</div>
+<div class="heart" style="left:25%; animation-delay:4s;">💗</div>
+<div class="heart" style="left:35%; animation-delay:1s;">💕</div>
+<div class="heart" style="left:45%; animation-delay:3s;">💘</div>
+<div class="heart" style="left:55%; animation-delay:5s;">❤️</div>
+<div class="heart" style="left:65%; animation-delay:2s;">💞</div>
+<div class="heart" style="left:75%; animation-delay:4s;">💝</div>
+<div class="heart" style="left:85%; animation-delay:1s;">💖</div>
+<div class="heart" style="left:95%; animation-delay:3s;">💗</div>
 
-    <!-- Birthday Card -->
-    <div class="card">
-        <h1>Happy Birthday 🎉</h1>
-        <h2>My Dearest Sister Alekhya 💕</h2>
+<!-- CARD -->
+<div class="card">
+    <h1>Happy Birthday 🎉</h1>
+    <h2>My Beautiful Sister Alekhya 💕</h2>
 
-        <p>
-            Today is all about celebrating you and the beautiful soul you are.
-            You bring so much love, laughter, and positivity into my life,
-            and I am endlessly grateful to have you as my sister.
-        </p>
+    <div class="big-heart">❤️</div>
 
-        <p>
-            May this year bring you new dreams, exciting opportunities,
-            and countless reasons to smile.
-            May your heart always be full of happiness,
-            and your path be filled with success and peace.
-        </p>
+    <p>
+        On this special day, I want you to know how deeply loved you are.
+        You are my sister, my best friend, my forever safe place.
+        Your smile lights up my world and your heart makes everything better.
+    </p>
 
-        <p>
-            No matter where life takes us, remember that I will always be by your side.
-            You are loved more than words can express, today and always.
-        </p>
+    <p>
+        May your life be filled with endless love, big dreams, sweet surprises,
+        and beautiful moments that make your heart smile every single day.
+        May this year bring you success, peace, and happiness beyond measure.
+    </p>
 
-        <div class="from">
-            With All My Love,<br>
-            Ishwarya 💖
-        </div>
+    <p>
+        No matter how big we grow or how far life takes us,
+        my love for you will always stay the same — strong, pure, and infinite.
+    </p>
+
+    <div class="from">
+        With All My Heart ❤️<br>
+        Ishwarya 💖
     </div>
+</div>
 
 </body>
 </html>
